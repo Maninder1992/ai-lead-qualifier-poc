@@ -1,0 +1,18 @@
+/* MessageBubble.css */
+.message-bubble {
+  padding: 8px 12px;
+  border-radius: 8px;
+  max-width: 60%;
+  word-wrap: break-word;
+  margin-bottom: 6px;
+}
+
+.message-bubble.user {
+  background-color: #daf1fc;
+  align-self: flex-end;
+}
+
+.message-bubble.ai {
+  background-color: #f1f0f0;
+  align-self: flex-start;
+}
